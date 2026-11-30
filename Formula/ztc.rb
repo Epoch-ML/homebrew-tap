@@ -4,9 +4,9 @@
 class Ztc < Formula
   desc "Coding agent with its self-contained desktop runtime"
   homepage "https://zergai.com/ztc"
-  url "https://github.com/Epoch-ML/ztc-releases/releases/download/ztc-desktop-preview-v0.26.0-beta.1/ztc.app.tar.gz"
-  version "0.26.0-beta.1"
-  sha256 "75d4ef64f5c82f16d2fa60afa5c63b0e0a2e10f6ab44cfa3398c7e08383b29d6"
+  url "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.28.0-beta.1/ztc.app.tar.gz"
+  version "0.28.0-beta.1"
+  sha256 "f58331890a0b7c7cf5f6a7261e924cf3c3220d81209766e1466f77955a4879a6"
   depends_on arch: :arm64
   depends_on :macos
 
